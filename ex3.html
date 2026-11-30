@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>menu</title>
+</head>
+<body>
+<h2>Composez votre menu</h2>
+<form id="f">
+<label>Entree :</label>
+<select id="ent">
+<option value="18">Pate en croute</option>
+<option value="12">Salade nicoise</option>
+</select>
+<fieldset>
+<legend>Plat principal (tu peux choisir plusieurs)</legend>
+<input type="checkbox" name="plat" value="32.5"> Cassoulet<br>
+<input type="checkbox" name="plat" value="25"> Couscous<br>
+<input type="checkbox" name="plat" value="28"> Brochettes
+</fieldset>
+<label>Dessert :</label>
+<select id="des">
+<option value="16.5">Glace</option>
+<option value="9">Tarte aux pommes</option>
+</select>
+<br><br>
+<button type="submit">Envoi</button>
+</form>
+<textarea id="fac" rows="10" cols="40" readonly></textarea>
+<script src="ex3.js"></script>
+</body>
+</html>
